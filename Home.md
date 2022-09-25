@@ -14,15 +14,16 @@ If hosting this yourself, please note that it uses the SondeHub-hosted instance 
 This work is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or any later version. This work is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose.  
 
 ## Differences from the HabHub predictor
-TODO.
-* No UUID in URL
-* URL contains prediction parameters.
-* Hourly/Daily Predictions
+The SondeHub predictor looks and operates in much the same way as the HabHub predictor that you might be familiar with. The main difference are:
+* There is no more prediction 'caching', so no more predict.habhub.org/?uuid=etc URLs. Predictions are all run on-demand.
+* When a prediction is run, the page URL is updated to include the prediction parameters. This URL can be copied and shared, though note that the prediction will be re-run whenever the page is loaded. 
+* Hourly prediction functionality has been merged into the main predictor site. Hourly predictions are now run on-demand.
 
 ## Using the Hourly/Daily Prediction Functionality
-TODO.
-* Dropdown to select time step
-* How to use the URL (e.g. start_datetime=now)
+* Configure the prediction parameters, including launch site, ascent/descent rates, burst altitude, and the launch time of the first prediction to be run.
+* Select the desired time step from the 'Prediction Type' drop-down box, located just above the 'Run Prediction' button. Predictions can be run with a 1/3/6/12 hourly time step, and a daily time step.
+* Run the prediction! This may take some time to display, as the predictions are all run on-demand.
+* The URL can be copied to share the prediction settings. the `launch_datetime` field in the URL can be replaced with `now`, to automatically populate the start time with the current time when the page is loaded. e.g. `launch_datetime=now`
 
 ## Credits & Acknowledgments
 Credit as detailed in individual files, but notably:  
