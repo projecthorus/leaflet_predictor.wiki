@@ -25,6 +25,8 @@ The SondeHub predictor looks and operates in much the same way as the HabHub pre
 * Run the prediction! This may take some time to display, as the predictions are all run on-demand.
 * The URL can be copied to share the prediction settings. the `launch_datetime` field in the URL can be replaced with `now`, to automatically populate the start time with the current time when the page is loaded. e.g. `launch_datetime=now`
 
+Note - for predictions for Meteorological Radiosonde launch sites, we recommend using the [launch site prediction functionality](https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide#launch-site-predictions) already available on the SondeHub Tracker.
+
 ## Credits & Acknowledgments
 Credit as detailed in individual files, but notably:  
 
