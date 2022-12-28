@@ -25,6 +25,16 @@ The SondeHub predictor looks and operates in much the same way as the HabHub pre
 * Run the prediction! This may take some time to display, as the predictions are all run on-demand.
 * The URL can be copied to share the prediction settings. the `launch_datetime` field in the URL can be replaced with `now`, to automatically populate the start time with the current time when the page is loaded. e.g. `launch_datetime=now`
 
+As an example, the following URL for an hourly prediction from the Auburn launch site:
+```
+https://predict.sondehub.org/?launch_datetime=2022-12-28T10%3A27%3A00Z&launch_latitude=-34.0297&launch_longitude=138.6917&launch_altitude=0&ascent_rate=5&profile=standard_profile&prediction_type=1_hour&burst_altitude=30000&descent_rate=5
+```
+... can be transformed into an 'on-demand' hourly prediction URL by replacing the `launch_datetime` field, resulting in:
+```
+https://predict.sondehub.org/?launch_datetime=now&launch_latitude=-34.0297&launch_longitude=138.6917&launch_altitude=0&ascent_rate=5&profile=standard_profile&prediction_type=1_hour&burst_altitude=30000&descent_rate=5
+```
+This can then be saved as a bookmark for future use.
+
 Note - for predictions for Meteorological Radiosonde launch sites, we recommend using the [launch site prediction functionality](https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide#launch-site-predictions) already available on the SondeHub Tracker.
 
 ## Credits & Acknowledgments
