@@ -20,10 +20,13 @@ The SondeHub predictor looks and operates in much the same way as the HabHub pre
 * Hourly prediction functionality has been merged into the main predictor site. Hourly predictions are now run on-demand.
 
 ## Using the Hourly/Daily Prediction Functionality
+Users familiar with the original Habhub predictor may be wondering where the hourly prediction functionality has gone! Instead of requiring administrators to set up each and every hourly prediction site, we decided to build this functionality into the predictor web interface, and allow these predictions to be run on-demand. 
+ 
+To setup an hourly prediction:
 * Configure the prediction parameters, including launch site, ascent/descent rates, burst altitude, and the launch time of the first prediction to be run.
 * Select the desired time step from the 'Prediction Type' drop-down box, located just above the 'Run Prediction' button. Predictions can be run with a 1/3/6/12 hourly time step, and a daily time step.
-* Run the prediction! This may take some time to display, as the predictions are all run on-demand.
-* The URL can be copied to share the prediction settings. the `launch_datetime` field in the URL can be replaced with `now`, to automatically populate the start time with the current time when the page is loaded. e.g. `launch_datetime=now`
+* Run the prediction! This may take some time to display, as the predictions are all run on-demand. Be patient and watch the pretty dots be drawn on the map!
+* The URL can be copied to share the prediction settings. The `launch_datetime` field in the URL can be replaced with `now`, to automatically populate the start time with the current time when the page is loaded. e.g. `launch_datetime=now`
 
 As an example, the following URL for an hourly prediction from the Auburn launch site:
 ```
